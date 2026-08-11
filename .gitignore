@@ -1,0 +1,6 @@
+/.safety-backups/
+/error_log
+/.env
+/.env.*
+!/\.env.example
+/venv/
